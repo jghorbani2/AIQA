@@ -1,0 +1,22 @@
+RBF Kernel Avg R²: -7.4170, Avg RMSE: 0.0854
+Rational Quadratic Kernel Avg R²: -6.1196, Avg RMSE: 0.0745
+Matern (ν=1.5) Kernel Avg R²: -6.3624, Avg RMSE: 0.0778
+Matern (ν=0.5) Kernel Avg R²: -6.5853, Avg RMSE: 0.0805
+Matern (ν=2.5) Kernel Avg R²: -6.2975, Avg RMSE: 0.0767
+Exp-Sine-Squared Kernel Avg R²: -6.1194, Avg RMSE: 0.0745
+Dot-Product Kernel Avg R²: 0.6222, Avg RMSE: 0.0184
+Dot-Product + RBF Kernel Avg R²: 0.6236, Avg RMSE: 0.0184
+Dot-Product * Rational Quadratic Kernel Avg R²: 0.6222, Avg RMSE: 0.0184
+Dot-Product + Matern (ν=1.5) Kernel Avg R²: 0.6222, Avg RMSE: 0.0184
+Dot-Product * Matern (ν=2.5) Kernel Avg R²: 0.6222, Avg RMSE: 0.0184
+RBF + WhiteKernel Kernel Avg R²: -7.4170, Avg RMSE: 0.0854
+Rational Quadratic + WhiteKernel Kernel Avg R²: -5.0390, Avg RMSE: 0.0634
+RBF * Rational Quadratic Kernel Avg R²: -7.3482, Avg RMSE: 0.0852
+Matern (ν=1.5) * RBF Kernel Avg R²: -7.2270, Avg RMSE: 0.0850
+Matern (ν=0.5) + RBF Kernel Avg R²: -6.9077, Avg RMSE: 0.0828
+Matern (ν=2.5) * Rational Quadratic Kernel Avg R²: -6.1226, Avg RMSE: 0.0745
+Additive (RBF + WhiteKernel) Kernel Avg R²: -7.4172, Avg RMSE: 0.0854
+Additive (Rational Quadratic + WhiteKernel) Kernel Avg R²: -5.0389, Avg RMSE: 0.0634
+Multiplicative (RBF * Matern) Kernel Avg R²: -7.4472, Avg RMSE: 0.0858
+
+Best Kernel: Dot-Product + RBF with Avg R²: 0.6236, Avg RMSE: 0.0184

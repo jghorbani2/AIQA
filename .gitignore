@@ -1,0 +1,37 @@
+# Environments
+.venv/
+.env
+.python-version
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# macOS
+.DS_Store
+
+# Logs and run artifacts
+run.log
+run_cli.log
+
+# Generated data artifacts
+data/*.json
+data/moisture_classification_*.csv
+data/xai_report_*.json
+data/xai_report_*.md
+prediction_vs_ndg_*.csv
+final_results_*.txt
+optimal_alpha_*.txt
+Hybrid_Lane_map_best_kernel_*.tiff
+Hybrid_Lane_map_*_kernel_*.tiff
+
+# SAM build
+.aws-sam/
+
+# Images/plots
+*.tiff
+
+# Node/npm (if any future UI)
+node_modules/
